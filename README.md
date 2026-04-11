@@ -11,4 +11,4 @@ Requirements:
    - CSS
    - JavaScript
 6. Learn Tips and trics to create Responsive Webpage
-7. Deploy the page via github page
+7. Deploy the page from github to vercel
