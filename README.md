@@ -1,14 +1,19 @@
-#Basic Template for Static Website
-Requirements:
+# Basic Template for Static Website Requirements
 
-1. VsCode
-2. Git Bash
-3. Google Account
-4. Github Account
-   Objective:
-5. Create static Web page the contains:
-   - HTML
-   - CSS
-   - JavaScript
-6. Learn Tips and trics to create Responsive Webpage
-7. Deploy the page from github to vercel
+## Tools Needed
+- VS Code
+- Git Bash
+- Google Account
+- GitHub Account
+
+## Objective
+Create a static web page that contains:
+- HTML
+- CSS
+- JavaScript
+
+## Learning Goals
+- Learn tips and tricks for creating a responsive web page
+
+## Deployment
+- Deploy the web page from GitHub to Vercel
